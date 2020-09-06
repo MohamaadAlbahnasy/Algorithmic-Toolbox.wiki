@@ -1,5 +1,5 @@
 
-#Algorithmic Toolbox
+Algorithmic-Toolbox-Solutions
 
  
 This course content can be found on coursera [here]( https://www.coursera.org/learn/algorithmic-toolbox?skipBrowseRedirect=true )  on coursera please note that solutions to different questions are provided in C++ language, so complete solutions are available in .cpp files and files. py and java files are just starter files provided by coursera.
